@@ -1,1 +1,0 @@
-# Open-Book-Long-CT
