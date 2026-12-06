@@ -1,6 +1,12 @@
 # Spring Boot Cognitive Skills Assessment
 
-**GitHub Repository:** `[Add your GitHub repository URL here]`
+**Student Name:** Pritom Kumar Sen Anom  
+**Student ID:** IT24061  
+**Course Title:** Software Engineering and Project Management  
+**Course Code:** ICT3106
+
+
+**GitHub Repository:** `https://github.com/Anom-27/Open-Book-Long-CT`
 
 ## Q1. Framework Basics
 
